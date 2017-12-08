@@ -35,11 +35,14 @@ A couple times an hour, an interval will have a predicted change that passes the
 My intuition is that a strong prediction is generally followed by a price movement in that direction over the span of several timesteps - so for example if you predict a price increase ten seconds out at time t, you hopefully buy right away and the price keeps increasing slowly. The next move you can make is to sell, and you don't sell until you predict the price is going down quickly enough to hit the threshold. So if everything is working the price has been increasing in the interim timesteps right before selling.*
 
 **Q) What is 'similarity' in the paper? Why do the authors say that they will use similarity instead of l2 norm for speed?**
-**A)** It is the similarity between a single vector and all the cluster centers. For example, to calculate dp_180, the price label predicted by the last 180 prices, you compare the vector of the last 180 prices to your set of the best/most predictive cluster centers of length 180. To compare two vectors, you usually use l2 norm, but the authors use their similarity function here. You get a similarity value for each cluster center, and you use this to weight the label of each cluster center when calculating a prediction.
+
+**A)**
+It is the similarity between a single vector and all the cluster centers. For example, to calculate dp_180, the price label predicted by the last 180 prices, you compare the vector of the last 180 prices to your set of the best/most predictive cluster centers of length 180. To compare two vectors, you usually use l2 norm, but the authors use their similarity function here. You get a similarity value for each cluster center, and you use this to weight the label of each cluster center when calculating a prediction.
 
 **Q) Do you think this repo is good code? [Caveat: No one actually asks me this but it bothers me]**
 
-**A)** This repo is terrible code! Matlab makes no sense for this task, everything is unnecessarily complex and half the comments (where they exist) are in Chinese. I shit you not. I recommend against forking it and building on it. However, the open-source financial modeling field is somewhere between nonexistent and an intrinsic oxymoron, so there is not much else out there. And people do seem to find it useful for understanding the process of the paper, so up it stays.
+**A)**
+This repo is terrible code! Matlab makes no sense for this task, everything is unnecessarily complex and half the comments (where they exist) are in Chinese. I shit you not. I recommend against forking it and building on it. However, the open-source financial modeling field is somewhere between nonexistent and an intrinsic oxymoron, so there is not much else out there. And people do seem to find it useful for understanding the sometimes-obscure paper, so up it stays.
 
 ***
 
