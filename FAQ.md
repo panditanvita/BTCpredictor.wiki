@@ -7,6 +7,8 @@ This is going to collect some of the questions that I receive regularly. Reminde
 **Q) Do you have recommendations on re-implementing the code so it's suitable for live trading?**
 
 **A)** 
+0. I recommend using ccxt as the back-end for placing orders: https://github.com/ccxt/ccxt
+
 1. Not Matlab. I used Python because it combines scientific computing libraries that make linear regressions and KMeans clustering very simple (I like sklearn: http://scikit-learn.org/stable/modules/clustering.html#k-means) as well as the requests module, which makes crypto-exchange REST APIs easy to handle.
 (and no, it's not available here because if multiple people run the exact same trader, it will lose effect ... sad I know. To kill the suspense, I didn't get good results live-trading anyways. Read onwards for a guess why)
 
